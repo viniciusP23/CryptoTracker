@@ -49,3 +49,60 @@ body {
     border-radius: 12px;
     flex: 1;
 }
+
+.card h2 {
+    font-size: 16px;
+    color: #94a3b8;
+}
+
+.card p {
+    font-size: 24px;
+    font-weight: 700;
+    margin-top: 10px;
+}
+
+.lista-section {
+    background-color: #1e293b;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.lista-section h2 {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+#lista-criptomoedas {
+    list-style: none;
+}
+
+#lista-criptomoedas li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    border-bottom: 1px solid #334155;
+}
+
+#lista-criptomoedas li div:first-child h3 {
+    font-size: 16px;
+}
+
+#lista-criptomoedas li div:first-child span {
+    color: #94a3b8;
+    font-size: 13px;
+}
+
+#lista-criptomoedas li div:last-child {
+    text-align: right;
+}
+
+#lista-criptomoedas li div:last-child p {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+#lista-criptomoedas li div:last-child span {
+    color: #22c55e;
+    font-size: 13px;
+}
