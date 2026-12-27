@@ -41,6 +41,7 @@ body {
     display: flex;
     gap: 10px;
     margin-bottom: 30px;
+    text-align: center;
 }
 
 .card {
@@ -91,6 +92,7 @@ body {
 #lista-criptomoedas li div:first-child span {
     color: #94a3b8;
     font-size: 13px;
+    text-transform: uppercase;
 }
 
 #lista-criptomoedas li div:last-child {
@@ -105,4 +107,16 @@ body {
 #lista-criptomoedas li div:last-child span {
     color: #22c55e;
     font-size: 13px;
+}
+
+.valorizacao {
+    color: #19b826;
+}
+
+.desvalorizacao {
+    color: #bb1111;
+}
+
+.img-currency {
+    width: 30px;
 }
