@@ -22,7 +22,7 @@
     <main>
         <h2>Resumo do mercado</h2>
         <section class="resumo-mercado">
-            
+
             <article class="card">
                 <h2>Total de criptomoedas</h2>
                 <p id="total-criptomoedas">quantidade de moedas encontradas.</p>
@@ -37,10 +37,19 @@
                 <h2>Valor do Ethereum</h2>
                 <p id="preco-ethereum">preço atual em reais.</p>
             </article>
+
         </section>
 
+        <div class="error">
+            <p id="mensagem-erro"></p>
+        </div>
+
         <section class="lista-section">
-            <h2>Criptomoedas</h2>
+            <div class="atualizar-lista">
+                <h2>Criptomoedas</h2>
+                <input id="pesquisa-cripto" type="text" placeholder="Pesquisar criptomoedas">
+                <button id="btn-atualizar"><img src="img/atualizar.png" alt="atualizar-icon"></button>
+            </div>
 
             <ul id="lista-criptomoedas">
                 <li>

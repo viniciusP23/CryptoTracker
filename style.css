@@ -47,8 +47,9 @@ body {
 .card {
     background-color: #1e293b;
     padding: 20px;
+    margin-top: 10px;
     border-radius: 12px;
-    flex: 1;
+    flex: 1;  
 }
 
 .card h2 {
@@ -109,6 +110,11 @@ body {
     font-size: 13px;
 }
 
+.atualizar-lista {
+    display: flex;
+    justify-content: space-between;
+}
+
 .valorizacao {
     color: #19b826;
 }
@@ -119,4 +125,23 @@ body {
 
 .img-currency {
     width: 30px;
+}
+
+.error {
+    text-align: center;
+    padding: 10px;
+}
+
+#btn-atualizar {
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+#pesquisa-cripto {
+    border: none;
+    border-radius: 10px;
+    outline: none;
+    text-align: center;
+    width: 300px;
 }
